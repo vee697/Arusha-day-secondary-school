@@ -655,4 +655,14 @@ a {
     .facility-list {
         grid-template-columns: 1fr;
     }
+}/* About section picture */
+#about .photo-panel {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    margin: auto;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
 }
