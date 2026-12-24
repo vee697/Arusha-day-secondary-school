@@ -385,7 +385,7 @@ a {
 .page-hero {
     background: linear-gradient(
         110deg, #173f35ed, #173f3588
-    ), url("images/school.jpg") center/cover no-repeat;
+    ), url("school.jpg") center/cover no-repeat;
     background-color: #173f35;
     color: white;
     padding: 75px 0;
@@ -655,15 +655,5 @@ a {
     .facility-list {
         grid-template-columns: 1fr;
     }
-}/* About section picture */
-#about .photo-panel {
-    width: 100%;
-    max-width: 550px;
-    height: 350px;
-    margin: auto;
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    border-radius: 12px;
-    overflow: hidden;
 }
+
