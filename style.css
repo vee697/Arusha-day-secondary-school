@@ -144,7 +144,7 @@ a {
         rgba(12,42,32,.78),
         rgba(12,42,32,.42) 55%,
         rgba(12,42,32,.16)
-    ), url("images/school.jpg") center/cover no-repeat;
+    ), url("school.jpg") center/cover no-repeat;
     background-color: #173f35;
     position: relative;
     overflow: hidden;
