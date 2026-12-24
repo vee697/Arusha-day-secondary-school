@@ -658,11 +658,12 @@ a {
 }/* About section picture */
 #about .photo-panel {
     width: 100%;
-    max-width: 400px;
-    height: 250px;
+    max-width: 550px;
+    height: 350px;
     margin: auto;
-    background-size: cover;
+    background-size: contain;
     background-position: center;
+    background-repeat: no-repeat;
     border-radius: 12px;
     overflow: hidden;
 }
